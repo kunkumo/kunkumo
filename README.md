@@ -8,6 +8,14 @@
 [![PVE Suite](https://img.shields.io/badge/Flagship-kunkun--pve--suite-111111?style=flat-square)](https://github.com/kunkumo/kunkun-pve-suite)
 [![Agent Stack](https://img.shields.io/badge/Showcase-kunkun--agent--stack-222222?style=flat-square)](https://github.com/kunkumo/kunkun-agent-stack)
 
+<br/><br/>
+
+<a href="https://github.com/kunkumo/kunkun-pve-suite">
+  <img src="https://raw.githubusercontent.com/kunkumo/kunkun-pve-suite/main/assets/demo-video-wall.gif" alt="KControl Multi-Host WebCodecs Video Wall & 1080p30 Solo Lease" width="840" />
+</a>
+
+<sub><em>Flagship preview: <b>Kunkun PVE Suite</b> — Multi-host H.264 WebCodecs video wall, UDP P2P (RS-FEC + NACK), Win32 COM virtual clipboard &amp; 6-verb <code>/v1/mcp</code> gateway.</em></sub>
+
 </div>
 
 ---
